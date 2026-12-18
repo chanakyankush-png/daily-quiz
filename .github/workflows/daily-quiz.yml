@@ -1,0 +1,20 @@
+name: Daily Quiz
+
+on:
+  schedule:
+    - cron: "30 2 * * *"      # 02:30 UTC = subah 8:00 baje IST
+  workflow_dispatch:           # manual test ke liye
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python send_quiz.py
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
