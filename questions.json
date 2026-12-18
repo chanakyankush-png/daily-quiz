@@ -1,0 +1,20 @@
+[
+  {
+    "q": "NCC ka full form kya hai?",
+    "options": ["National Cadet Corps", "National Civil Corps", "National Combat Corps", "National Cadet Council"],
+    "answer": 0,
+    "explain": "NCC ka full form National Cadet Corps hai."
+  },
+  {
+    "q": "NCC ki sthapna kis saal hui thi?",
+    "options": ["1942", "1948", "1950", "1962"],
+    "answer": 1,
+    "explain": "NCC ki sthapna 1948 me hui thi."
+  },
+  {
+    "q": "NCC ka motto kya hai?",
+    "options": ["Unity and Discipline", "Service Before Self", "Duty and Honour", "Strength in Unity"],
+    "answer": 0,
+    "explain": "NCC ka motto 'Ekta aur Anushasan' (Unity and Discipline) hai."
+  }
+]
