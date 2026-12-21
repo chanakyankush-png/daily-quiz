@@ -3,7 +3,9 @@ from zoneinfo import ZoneInfo
 from telegram import Bot
 
 TOKEN = os.environ["BOT_TOKEN"]
-CHAT_ID = int(os.environ["CHAT_ID"])
+RAW_CHAT_ID = os.environ.get("CHAT_ID", "")
+print("CHAT_ID length:", len(RAW_CHAT_ID), "| starts with minus:", RAW_CHAT_ID.strip().startswith("-"), "| only digits after minus:", RAW_CHAT_ID.strip().lstrip("-").isdigit())
+CHAT_ID = int(RAW_CHAT_ID.strip().replace("−", "-").replace("–", "-").replace('"', ""))
 START_DATE = datetime.date(2026, 12, 18)   # jis din se Day 1 shuru
 PER_DAY = 10
 
