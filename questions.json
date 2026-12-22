@@ -1,20 +1,1322 @@
 [
   {
-    "q": "NCC ka full form kya hai?",
-    "options": ["National Cadet Corps", "National Civil Corps", "National Combat Corps", "National Cadet Council"],
-    "answer": 0,
-    "explain": "NCC ka full form National Cadet Corps hai."
-  },
-  {
-    "q": "NCC ki sthapna kis saal hui thi?",
-    "options": ["1942", "1948", "1950", "1962"],
+    "q": "What is the safety on a firearm?",
+    "options": [
+      "A part of the sight",
+      "A mechanical device that blocks the trigger or hammer to prevent accidental firing",
+      "A part of the barrel",
+      "A grip aid"
+    ],
     "answer": 1,
-    "explain": "NCC ki sthapna 1948 me hui thi."
+    "explain": "Safety - A mechanical device that blocks the trigger or hammer to prevent accidental firing.\nसेफ्टी एक यांत्रिक युक्ति है जो ट्रिगर या हैमर को रोककर आकस्मिक फायर रोकती है।"
   },
   {
-    "q": "NCC ka motto kya hai?",
-    "options": ["Unity and Discipline", "Service Before Self", "Duty and Honour", "Strength in Unity"],
+    "q": "What is done if the rifle is pointing to the right?",
+    "options": [
+      "Move the body position a little right",
+      "Move the body position a little left",
+      "Move the right hand forward",
+      "Move the right hand backward"
+    ],
+    "answer": 1,
+    "explain": "Move the body position a little to the left.\nशरीर की स्थिति थोड़ी बाईं ओर करें।"
+  },
+  {
+    "q": "What is the minor deformation that occurs as the bullet traverses the barrel called?",
+    "options": [
+      "Setback deformation",
+      "Yaw",
+      "Keyholing",
+      "Tumbling"
+    ],
     "answer": 0,
-    "explain": "NCC ka motto 'Ekta aur Anushasan' (Unity and Discipline) hai."
+    "explain": "Setback deformation - The minor deformation that occurs as the bullet traverses the barrel.\nसेटबैक डिफॉर्मेशन – गोली के बैरल से गुज़रते समय होने वाला मामूली विरूपण।"
+  },
+  {
+    "q": "For what is grouping very important?",
+    "options": [
+      "Cleaning the weapon",
+      "Range safety",
+      "Ammunition selection",
+      "Weapon zeroing"
+    ],
+    "answer": 3,
+    "explain": "Grouping is very important for weapon zeroing.\nग्रुपिंग वेपन ज़ीरोइंग के लिए बहुत महत्वपूर्ण है।"
+  },
+  {
+    "q": "How many details form up behind their targets on the firing point at first?",
+    "options": [
+      "One",
+      "Three",
+      "All",
+      "The first two"
+    ],
+    "answer": 3,
+    "explain": "The first two details form up behind their targets on the firing point.\nफायरिंग पॉइंट पर पहले दो डिटेल अपने लक्ष्यों के पीछे फॉर्म-अप होते हैं।"
+  },
+  {
+    "q": "What are the highest points obtainable in the grouping practice?",
+    "options": [
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "answer": 1,
+    "explain": "The highest points obtainable in the grouping practice are 40.\nग्रुपिंग अभ्यास में अधिकतम अंक 40 हैं।"
+  },
+  {
+    "q": "Which is the popular calibre named in the chapter?",
+    "options": [
+      "The Point 22 Long Rifle",
+      "The Point 22 Short",
+      "The Point 303",
+      "The 5.56 mm"
+    ],
+    "answer": 0,
+    "explain": "The .22 Long Rifle is the popular calibre, introduced in 1887 by Stevens Arms.\n.22 लॉन्ग राइफल लोकप्रिय कैलिबर है; 1887 में स्टीवन्स आर्म्स ने शुरू की।"
+  },
+  {
+    "q": "What does keeping both eyes open provide?",
+    "options": [
+      "Better focus",
+      "A steadier hold",
+      "A clearer foresight",
+      "Better peripheral vision and situational awareness"
+    ],
+    "answer": 3,
+    "explain": "Keeping both eyes open gives better peripheral vision and situational awareness.\nदोनों आँखें खुली रखने से परिधीय दृष्टि बेहतर होती है।"
+  },
+  {
+    "q": "For which activities are bolt-action rifles a popular choice?",
+    "options": [
+      "Close combat",
+      "Accuracy dependent activities like hunting and long-range shooting",
+      "Suppressive fire",
+      "Rapid fire"
+    ],
+    "answer": 1,
+    "explain": "They suit accuracy dependent activities like hunting and long-range shooting.\nबोल्ट-एक्शन राइफलें शिकार व लंबी दूरी की शूटिंग जैसी सटीकता-आधारित गतिविधियों के लिए उपयुक्त हैं।"
+  },
+  {
+    "q": "What is grouping displacement?",
+    "options": [
+      "The width of the group",
+      "The distance to the target",
+      "The spread of the shots",
+      "The distance between the calculated centre of the group and the intended point of aim"
+    ],
+    "answer": 3,
+    "explain": "Grouping displacement: distance between group centre and point of aim (Accuracy).\nग्रुप के केंद्र और निशाने के बीच की दूरी (सटीकता)।"
+  },
+  {
+    "q": "What is the height of the High Wall obstacle?",
+    "options": [
+      "10 feet",
+      "8 feet",
+      "6 feet",
+      "12 feet"
+    ],
+    "answer": 2,
+    "explain": "The High Wall is a bricked wall 6 feet high and 12 feet long, plastered on both sides.\nहाई वॉल 6 फीट ऊँची और 12 फीट लंबी ईंटों की दीवार है, दोनों ओर प्लास्टर।"
+  },
+  {
+    "q": "'Obstacle Course' is a prestigious team competition during the camp.",
+    "options": [
+      "AITSC",
+      "AINSC",
+      "AIVSC",
+      "RDC"
+    ],
+    "answer": 0,
+    "explain": "The Obstacle Course is a prestigious team competition during the AITSC camp.\nऑब्स्टेकल कोर्स AITSC कैंप की प्रतिष्ठित टीम प्रतियोगिता है।"
+  },
+  {
+    "q": "How many feet apart is each obstacle placed on the NCC obstacle course?",
+    "options": [
+      "25",
+      "40",
+      "30",
+      "50"
+    ],
+    "answer": 2,
+    "explain": "Each obstacle on the course is placed 30 feet apart.\nकोर्स की हर बाधा 30 फीट की दूरी पर होती है।"
+  },
+  {
+    "q": "What did Leonardo da Vinci envision in the late 15th century?",
+    "options": [
+      "A parachute for descent from towers",
+      "Machines resembling birds and bats capable of flight without a pilot",
+      "A steam-powered airship",
+      "A gunpowder-driven flying machine"
+    ],
+    "answer": 1,
+    "explain": "Late 15th century: Leonardo da Vinci imagined pilotless flying machines.\n15वीं सदी के अंत में दा विंची ने बिना पायलट उड़ने वाली मशीनों की कल्पना की।"
+  },
+  {
+    "q": "Through what does weight act?",
+    "options": [
+      "The centre of pressure",
+      "The longitudinal axis",
+      "The centre of gravity",
+      "The centre of lift"
+    ],
+    "answer": 2,
+    "explain": "Weight - The force of gravity pulling the object downward toward the Earth, acting through the centre of gravity.\nभार (वेट) गुरुत्व केंद्र से होकर कार्य करता है।"
+  },
+  {
+    "q": "By which modes may an unmanned aircraft system be transferred?",
+    "options": [
+      "Sale only",
+      "Sale, lease, gift or any other mode",
+      "Sale or lease only",
+      "Gift or inheritance only"
+    ],
+    "answer": 1,
+    "explain": "By sale, lease, gift or any other mode.\nबिक्री, पट्टे, उपहार या किसी अन्य माध्यम से।"
+  },
+  {
+    "q": "Which three benefits does precision farming with drones bring?",
+    "options": [
+      "Faster harvesting, easier storage and better transport",
+      "More land, more water and more labour",
+      "Higher prices, lower taxes and more subsidies",
+      "Boosted productivity, reduced waste and less environmental impact"
+    ],
+    "answer": 3,
+    "explain": "Boosted productivity, reduced waste and less environmental impact.\nसटीक खेती से उत्पादकता बढ़ती है, बर्बादी घटती है और पर्यावरण पर प्रभाव कम होता है।"
+  },
+  {
+    "q": "What chance of precipitation is acceptable in the weather check?",
+    "options": [
+      "Less than 25 per cent",
+      "Less than 50 per cent",
+      "Less than 10 per cent",
+      "Less than 5 per cent"
+    ],
+    "answer": 2,
+    "explain": "Chance of precipitation - Less than 10 per cent\nवर्षा की संभावना 10 प्रतिशत से कम होनी चाहिए (हवा 15 नॉट से कम, बादल आधार कम से कम 500 फीट)।"
+  },
+  {
+    "q": "What is a drone acknowledgement number?",
+    "options": [
+      "Unique number issued by Digital Sky Platform for UAS in India",
+      "The tracking number for a drone delivery",
+      "The registration number painted on the airframe",
+      "The pilot's certification number"
+    ],
+    "answer": 0,
+    "explain": "The unique number issued by the Digital Sky Platform under the voluntary disclosure scheme.\nडिजिटल स्काई प्लेटफ़ॉर्म द्वारा दिया गया विशिष्ट नंबर।"
+  },
+  {
+    "q": "Where are ailerons located?",
+    "options": [
+      "On the trailing edge of each wing",
+      "On the trailing edge of the horizontal stabilizer",
+      "On the leading edge of each wing",
+      "On the trailing edge of the vertical stabilizer"
+    ],
+    "answer": 0,
+    "explain": "Ailerons sit on each wing's trailing edge and control Roll.\nएलेरॉन पंख के पिछले किनारे पर होते हैं और रोल नियंत्रित करते हैं।"
+  },
+  {
+    "q": "For how long does a remote pilot licence remain valid?",
+    "options": [
+      "For life",
+      "Ten years",
+      "Five years",
+      "Fifteen years"
+    ],
+    "answer": 1,
+    "explain": "A remote pilot licence remains valid for ten years.\nरिमोट पायलट लाइसेंस दस वर्ष के लिए वैध रहता है।"
+  },
+  {
+    "q": "What do drones with thermal cameras find on solar farms?",
+    "options": [
+      "Cable faults underground",
+      "Inverter failures",
+      "Dust accumulation on panels",
+      "Hotspots from damage or debris"
+    ],
+    "answer": 3,
+    "explain": "They find hotspots from damage or debris.\nथर्मल कैमरे वाले ड्रोन क्षति या मलबे से बने हॉटस्पॉट खोजते हैं।"
+  },
+  {
+    "q": "What does TFR stand for?",
+    "options": [
+      "Time For Recovery",
+      "Total Flight Range",
+      "Terminal Flight Route",
+      "Temporary Flight Restriction"
+    ],
+    "answer": 3,
+    "explain": "The abbreviation TFR stands for Temporary Flight Restriction.\nTFR = टेम्पररी फ्लाइट रेस्ट्रिक्शन।"
+  },
+  {
+    "q": "What is the wingspan of the Predator?",
+    "options": [
+      "10 metres, or 33 feet",
+      "20 metres, or 65 feet",
+      "14.9 metres, or 49 feet",
+      "8.2 metres, or 27 feet"
+    ],
+    "answer": 2,
+    "explain": "Wingspan - 14.9 metres, or 49 feet.\nप्रीडेटर का पंख-विस्तार 14.9 मीटर (49 फीट) है।"
+  },
+  {
+    "q": "How does increasing the angle of attack affect lift?",
+    "options": [
+      "It always increases lift",
+      "It always reduces lift",
+      "It has no effect on lift",
+      "It increases lift, up to a certain point"
+    ],
+    "answer": 3,
+    "explain": "Increasing the angle of attack increases lift, up to a certain point.\nअटैक एंगल बढ़ाने से लिफ्ट एक सीमा तक बढ़ती है।"
+  },
+  {
+    "q": "Which two safety features does the Digital Sky system include?",
+    "options": [
+      "Encryption and authentication",
+      "Geo-fencing and tracking",
+      "Collision avoidance and autopilot",
+      "Weather forecasting and routing"
+    ],
+    "answer": 1,
+    "explain": "Geo-fencing and tracking are the two safety features.\nडिजिटल स्काई की दो सुरक्षा सुविधाएँ: जियो-फेंसिंग और ट्रैकिंग।"
+  },
+  {
+    "q": "Since when have countries at war been using drones?",
+    "options": [
+      "Since the Second World War",
+      "Since the 2000s",
+      "Since the 1960s",
+      "As early as the First World War"
+    ],
+    "answer": 3,
+    "explain": "No pilot's life is risked, so drones have been used since World War I.\nपायलट का जोखिम नहीं, इसलिए पहले विश्व युद्ध से ड्रोन उपयोग में हैं।"
+  },
+  {
+    "q": "In which order are the remote control and aircraft powered up?",
+    "options": [
+      "The remote control first, then the aircraft",
+      "The aircraft first, then the remote control",
+      "Either order is acceptable",
+      "Both at the same time"
+    ],
+    "answer": 0,
+    "explain": "Power up the remote control first, then the aircraft, and position the transmitter antennas towards the sky.\nपहले रिमोट कंट्रोल, फिर विमान चालू करें; ट्रांसमीटर एंटीना आकाश की ओर रखें।"
+  },
+  {
+    "q": "For what is an MRPAS used?",
+    "options": [
+      "Surveillance and delivery",
+      "Educational and research purposes without payload",
+      "Combat operations",
+      "Cargo transport"
+    ],
+    "answer": 1,
+    "explain": "MRPAS — Model Remotely Piloted Aircraft System - Used for educational and research purposes without payload.\nMRPAS (मॉडल रिमोटली पायलटेड एयरक्राफ्ट सिस्टम) बिना पेलोड शिक्षा व अनुसंधान के लिए है।"
+  },
+  {
+    "q": "How is a quadcopter's altitude controlled?",
+    "options": [
+      "By the overall speed of all four rotors",
+      "By the pitch angle of the airframe",
+      "By the differential speed of paired rotors",
+      "By adjusting the blade pitch"
+    ],
+    "answer": 0,
+    "explain": "Altitude - Controlled by the overall speed of all four rotors\nक्वाडकॉप्टर की ऊँचाई चारों रोटरों की कुल गति से नियंत्रित होती है।"
+  },
+  {
+    "q": "Which unmanned aircraft system may operate without third-party insurance?",
+    "options": [
+      "A Small unmanned aircraft system",
+      "A Micro unmanned aircraft system",
+      "Any system flown for non-commercial purposes",
+      "A Nano unmanned aircraft system"
+    ],
+    "answer": 3,
+    "explain": "A Nano unmanned aircraft system may operate without it.\nनैनो मानव रहित विमान प्रणाली बिना थर्ड-पार्टी बीमा के उड़ सकती है।"
+  },
+  {
+    "q": "What can drones deliver to hard-to-reach places in a disaster?",
+    "options": [
+      "Fuel and generators",
+      "Heavy equipment",
+      "Building materials",
+      "Medical supplies or rescue gear"
+    ],
+    "answer": 3,
+    "explain": "Delivery - Medical supplies or rescue gear to hard-to-reach places\nआपदा में ड्रोन दुर्गम स्थानों तक चिकित्सा सामग्री या बचाव उपकरण पहुँचाते हैं।"
+  },
+  {
+    "q": "How is the throttle increased?",
+    "options": [
+      "By pushing the left stick forwards",
+      "By pushing the right stick forwards",
+      "By pushing both sticks forwards",
+      "By pulling the left stick backward"
+    ],
+    "answer": 0,
+    "explain": "Throttle - Pushing the left stick forwards increases it - Adjusts the altitude, or height, of the drone.\nबाएँ स्टिक को आगे करने से थ्रॉटल बढ़ता है (ऊँचाई नियंत्रित होती है)।"
+  },
+  {
+    "q": "Which Indian state records the highest literacy rate?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Delhi",
+      "Goa"
+    ],
+    "answer": 0,
+    "explain": "Kerala records the highest literacy rate in India.\nकेरल में भारत की सबसे अधिक साक्षरता दर है।"
+  },
+  {
+    "q": "What does the Line of Control divide?",
+    "options": [
+      "India and Pakistan in the Rann of Kutch",
+      "Indian and Pakistani troop positions on the Siachen Glacier",
+      "The Indian and Pakistan occupied parts of the former princely state of Jammu and Kashmir",
+      "India and China in Ladakh"
+    ],
+    "answer": 2,
+    "explain": "The LoC divides the Indian and Pakistan-held parts of former J&K state.\nनियंत्रण रेखा जम्मू-कश्मीर के भारतीय व पाकिस्तानी हिस्सों को बाँटती है।"
+  },
+  {
+    "q": "On which dates did the violent clash in Ladakh take place in 2020?",
+    "options": [
+      "20 October",
+      "2 July",
+      "20-21 May",
+      "15-16 June"
+    ],
+    "answer": 3,
+    "explain": "Violent clash in Ladakh - 15-16 June 2020.\nलद्दाख में हिंसक झड़प 15–16 जून 2020 को हुई।"
+  },
+  {
+    "q": "How long is India's coastline including its island territories?",
+    "options": [
+      "Over 9,000 km",
+      "About 6,100 km",
+      "About 5,422 km",
+      "Over 7,516.5 km"
+    ],
+    "answer": 3,
+    "explain": "Coastline including island territories - over 7,516.5 km.\nद्वीप क्षेत्रों सहित भारत की तटरेखा 7,516.5 किमी से अधिक है।"
+  },
+  {
+    "q": "What does the Line of Actual Control separate?",
+    "options": [
+      "India from Bhutan",
+      "India from Nepal",
+      "Indian territory from Chinese controlled territory of Tibet",
+      "India from Myanmar"
+    ],
+    "answer": 2,
+    "explain": "It separates Indian territory from Chinese controlled territory of Tibet.\nवास्तविक नियंत्रण रेखा (LAC) भारतीय क्षेत्र को चीन-नियंत्रित तिब्बत से अलग करती है।"
+  },
+  {
+    "q": "Which three demands typically drive insurgencies in the Northeast?",
+    "options": [
+      "Trade access, land rights and fishing rights",
+      "Greater autonomy, secession, or control over local resources",
+      "Language rights, reservations and subsidies",
+      "Statehood, currency and taxation powers"
+    ],
+    "answer": 1,
+    "explain": "Greater autonomy, secession, or control over local resources drive them.\nउत्तर-पूर्व में उग्रवाद अधिक स्वायत्तता, अलगाव या स्थानीय संसाधनों पर नियंत्रण की माँग से चलता है।"
+  },
+  {
+    "q": "In a district, who is the final authority on Civil Defence?",
+    "options": [
+      "District SP",
+      "DDMA",
+      "District Magistrate",
+      "Chief Minister"
+    ],
+    "answer": 2,
+    "explain": "The District Magistrate is the final authority on Civil Defence in a district.\nज़िले में सिविल डिफेंस का अंतिम प्राधिकारी ज़िला मजिस्ट्रेट है।"
+  },
+  {
+    "q": "What must be obtained before deploying cadets on disaster tasks?",
+    "options": [
+      "Police clearance",
+      "A medical certificate",
+      "Parental consent",
+      "A district magistrate's order"
+    ],
+    "answer": 2,
+    "explain": "Parental consent must be obtained before deploying cadets.\nकैडेटों को तैनात करने से पहले अभिभावकों की सहमति आवश्यक है।"
+  },
+  {
+    "q": "What clothing should an emergency kit hold per person?",
+    "options": [
+      "Only a change of shirt and trousers",
+      "Two complete changes of clothing",
+      "One full change of clothes and shoes: jacket, pants, shirt, hat, mittens, scarf",
+      "Only a coat and sturdy shoes"
+    ],
+    "answer": 2,
+    "explain": "Kit: jacket, long pants, long sleeve shirt, sturdy shoes, hat, mittens, scarf.\nकिट में जैकेट, लंबी पैंट, पूरी बाँह की कमीज़, जूते, टोपी, दस्ताने, मफ़लर।"
+  },
+  {
+    "q": "How should a rescuer move into a smoke-filled room?",
+    "options": [
+      "Run through quickly",
+      "Crawl, keeping close to the wall and near the floor",
+      "Walk upright along the centre of the room",
+      "Move along the ceiling line"
+    ],
+    "answer": 1,
+    "explain": "Crawl, keeping close to the wall and near the floor, in a smoke-filled room.\nधुएँ वाले कमरे में दीवार के पास, फ़र्श के निकट रेंगकर चलें।"
+  },
+  {
+    "q": "Which has a higher resource-to-patient ratio?",
+    "options": [
+      "A disaster area, compared with an emergency room",
+      "A refugee camp, compared with a hospital",
+      "A field hospital, compared with an emergency room",
+      "An emergency room, compared with a disaster area"
+    ],
+    "answer": 3,
+    "explain": "An emergency room has a higher resource-to-patient ratio than a disaster area, which is why the two use different systems.\nआपातकालीन कक्ष में आपदा क्षेत्र की तुलना में संसाधन-रोगी अनुपात अधिक होता है।"
+  },
+  {
+    "q": "How is the immediate impact of a traumatic event usually described?",
+    "options": [
+      "Immediate, mild and transient, though it can affect mental health greatly in the long run",
+      "Always mild and short-lived",
+      "Rarely noticeable at the time",
+      "Always severe and permanent"
+    ],
+    "answer": 0,
+    "explain": "Immediate, mild and transient, but it can greatly affect mental health long term.\nअसर तुरंत व हल्का, पर लंबे समय में मानसिक स्वास्थ्य पर भारी।"
+  },
+  {
+    "q": "What does situational awareness as an organising skill require?",
+    "options": [
+      "Briefing the media regularly",
+      "Monitoring and assessing the situation in real time and analysing data quickly",
+      "Maintaining a duty roster",
+      "Keeping a record of all decisions"
+    ],
+    "answer": 1,
+    "explain": "Situational awareness - Monitoring and assessing the situation in real time and analysing data quickly.\nस्थितिजन्य जागरूकता = स्थिति की रीयल-टाइम निगरानी व आकलन तथा आँकड़ों का तेज़ विश्लेषण।"
+  },
+  {
+    "q": "On which date was the Disaster Management Act of India enacted?",
+    "options": [
+      "23 December 2004",
+      "10 July 1968",
+      "26 January 2005",
+      "23 December 2005"
+    ],
+    "answer": 3,
+    "explain": "The Disaster Management Act of India was enacted on 23 December 2005.\nआपदा प्रबंधन अधिनियम 23 दिसंबर 2005 को लागू हुआ।"
+  },
+  {
+    "q": "Why must you not walk through flowing flood water?",
+    "options": [
+      "It is colder than it looks",
+      "It is always contaminated",
+      "Currents can be deceptive and shallow, fast moving water can knock you off your feet",
+      "It hides sharp objects"
+    ],
+    "answer": 2,
+    "explain": "Never walk through flowing flood water: even shallow fast water can knock you down.\nबहते बाढ़ जल में न चलें; उथला तेज़ पानी भी गिरा सकता है।"
+  },
+  {
+    "q": "What share of India's cultivable area is vulnerable to droughts?",
+    "options": [
+      "59 per cent",
+      "12 per cent",
+      "68 per cent",
+      "33 per cent"
+    ],
+    "answer": 2,
+    "explain": "Droughts - 68 per cent of the cultivable area.\nसूखे से प्रभावित: कृषि योग्य क्षेत्र का 68 प्रतिशत।"
+  },
+  {
+    "q": "Which four steps make up rescue operations?",
+    "options": [
+      "Cordon, evacuate, treat and transport",
+      "Search, locate, mark and report",
+      "Stabilise the scene, access victims, provide first aid and evacuate safely",
+      "Assess, plan, deploy and command"
+    ],
+    "answer": 2,
+    "explain": "Rescue operations - Stabilise the scene, access victims, provide first aid and evacuate safely\nबचाव अभियान: दृश्य स्थिर करें, पीड़ितों तक पहुँचें, प्राथमिक उपचार दें, सुरक्षित निकासी करें।"
+  },
+  {
+    "q": "Which patients are called expectant patients?",
+    "options": [
+      "Those expecting surgery",
+      "Those in the waiting area",
+      "Those unlikely to survive regardless of care",
+      "Those awaiting transport"
+    ],
+    "answer": 2,
+    "explain": "Expectant - Those unlikely to survive regardless of care.\nएक्सपेक्टेंट = वे रोगी जिनके बचने की संभावना उपचार के बावजूद कम है।"
+  },
+  {
+    "q": "What does the Link step involve?",
+    "options": [
+      "Connecting them to the media",
+      "Introducing them to a psychiatrist",
+      "Recording their details for follow-up",
+      "Helping the person with their immediate needs and trying to solve their issues"
+    ],
+    "answer": 3,
+    "explain": "It means helping with their immediate needs and trying to solve their issues.\n\"लिंक\" चरण में व्यक्ति की तात्कालिक ज़रूरतों में मदद कर समस्याएँ सुलझाने का प्रयास होता है।"
+  },
+  {
+    "q": "What must public awareness campaigns ensure across platforms?",
+    "options": [
+      "Frequent repetition",
+      "Consistent messaging",
+      "Maximum reach",
+      "Local language delivery"
+    ],
+    "answer": 1,
+    "explain": "Public awareness campaigns must ensure consistent messaging across.\nजन-जागरूकता अभियानों में सभी माध्यमों पर एकसमान संदेश होना चाहिए।"
+  },
+  {
+    "q": "How many battalions does the NDRF presently comprise?",
+    "options": [
+      "10",
+      "20",
+      "16",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "The force presently comprises 16 battalions.\nNDRF में वर्तमान में 16 बटालियन हैं।"
+  },
+  {
+    "q": "Why may a tsunami emergency last days or weeks?",
+    "options": [
+      "Electricity, food, water and protective services may take that long to be restored",
+      "Waves keep arriving for weeks",
+      "Roads are permanently destroyed",
+      "Aftershocks continue for weeks"
+    ],
+    "answer": 0,
+    "explain": "Electricity, food, water and protective services may take that long to be restored.\nसुनामी आपातकाल दिनों/हफ्तों चल सकता है क्योंकि बिजली, भोजन, पानी व सुरक्षा सेवाएँ बहाल होने में समय लगता है।"
+  },
+  {
+    "q": "What share of India's flood-exposed states have a high tele density ratio?",
+    "options": [
+      "More than 88 per cent",
+      "100 per cent",
+      "About 33 per cent",
+      "About 66 per cent"
+    ],
+    "answer": 0,
+    "explain": "More than 88 per cent of the flood-exposed states have a high tele density ratio.\nबाढ़-प्रभावित राज्यों में 88 प्रतिशत से अधिक में टेली-घनत्व अनुपात उच्च है।"
+  },
+  {
+    "q": "Which techniques belong to high-angle rescue?",
+    "options": [
+      "Winching and airlifting",
+      "Probing and shovelling",
+      "Sonar and dive searching",
+      "Rappelling, rope systems and pulley setups"
+    ],
+    "answer": 3,
+    "explain": "High-angle or rope rescue - Victims trapped in steep terrain, cliffs or tall buildings, using rappelling, rope systems and pulley setups\nहाई-एंगल (रस्सी) बचाव: रैपलिंग, रस्सी प्रणाली और पुली सेटअप।"
+  },
+  {
+    "q": "Why is biodiversity ethically significant?",
+    "options": [
+      "It maintains ecosystem stability",
+      "It provides income from tourism",
+      "It preserves different cultures and spiritual heritage, and all species have a right to exist",
+      "It supplies medicines and food"
+    ],
+    "answer": 2,
+    "explain": "It preserves different cultures and spiritual heritage, and all species have a right to exist.\nजैव विविधता विभिन्न संस्कृतियों व आध्यात्मिक विरासत को सँजोती है और हर प्रजाति को जीने का अधिकार है।"
+  },
+  {
+    "q": "What share of the Earth's surface is covered with water?",
+    "options": [
+      "50 per cent",
+      "70 per cent",
+      "80 per cent",
+      "60 per cent"
+    ],
+    "answer": 1,
+    "explain": "Earth's surface covered with water - 70 per cent\nपृथ्वी की सतह का 70 प्रतिशत जल से ढका है।"
+  },
+  {
+    "q": "What share of India's waste is recyclable material such as paper, glass and metals?",
+    "options": [
+      "10 to 15 per cent",
+      "50 to 60 per cent",
+      "20 to 30 per cent",
+      "5 to 10 per cent"
+    ],
+    "answer": 2,
+    "explain": "Recyclable material such as paper, glass and metals - 20 to 30 per cent\nभारत के कचरे का 20–30 प्रतिशत कागज़, काँच, धातु जैसा पुनर्चक्रणीय है।"
+  },
+  {
+    "q": "Which infrastructure examples are given for community development?",
+    "options": [
+      "Markets, shops and warehouses",
+      "Roads, bridges and canals",
+      "Parks, community centres and healthcare facilities",
+      "Schools, hostels and libraries"
+    ],
+    "answer": 2,
+    "explain": "The infrastructure examples given are parks, community centres and healthcare facilities.\nसामुदायिक विकास के ढाँचे: पार्क, सामुदायिक केंद्र और स्वास्थ्य सुविधाएँ।"
+  },
+  {
+    "q": "Into what were insanitary toilets to be converted?",
+    "options": [
+      "Pour-flush toilets",
+      "Community toilets",
+      "Septic tank toilets",
+      "Bio-toilets"
+    ],
+    "answer": 0,
+    "explain": "Toilets - Insanitary toilets to be converted into pour-flush toilets.\nअस्वच्छ शौचालयों को पोर-फ्लश शौचालयों में बदलना था।"
+  },
+  {
+    "q": "What is notable about gender stereotypes and evidence?",
+    "options": [
+      "They are supported by research",
+      "They apply only in rural areas",
+      "They are often inaccurate and continue to exist even when there is evidence against them",
+      "They change quickly when evidence appears"
+    ],
+    "answer": 2,
+    "explain": "They are often inaccurate and continue to exist even when there is evidence against them.\nलैंगिक रूढ़ियाँ प्रायः गलत होती हैं और प्रमाण के विपरीत होने पर भी बनी रहती हैं।"
+  },
+  {
+    "q": "Which communities are named as particularly affected by caste discrimination?",
+    "options": [
+      "Dalits and Adivasis",
+      "Religious minorities",
+      "Women and children",
+      "Migrant workers"
+    ],
+    "answer": 0,
+    "explain": "Caste discrimination - Particularly affects Dalits and Adivasis.\nजातिगत भेदभाव विशेष रूप से दलितों और आदिवासियों को प्रभावित करता है।"
+  },
+  {
+    "q": "What kind of citizenship does the Constitution of India establish?",
+    "options": [
+      "A single citizenship for the entire country",
+      "Citizenship by domicile only",
+      "Dual citizenship",
+      "Separate state and national citizenship"
+    ],
+    "answer": 0,
+    "explain": "It establishes a single citizenship for the entire country.\nसंविधान पूरे देश के लिए एकल नागरिकता स्थापित करता है।"
+  },
+  {
+    "q": "How many people die on Indian roads each day?",
+    "options": [
+      "1,000",
+      "460",
+      "20",
+      "200"
+    ],
+    "answer": 1,
+    "explain": "About 460 people die on Indian roads each day.\nभारत की सड़कों पर प्रतिदिन लगभग 460 लोग मरते हैं।"
+  },
+  {
+    "q": "Which economic consequences of social problems are listed?",
+    "options": [
+      "Currency depreciation and inflation",
+      "Reduced productivity, increased healthcare costs and decreased economic growth",
+      "Higher taxes and lower savings",
+      "Falling exports and rising imports"
+    ],
+    "answer": 1,
+    "explain": "Reduced productivity, increased healthcare costs and decreased economic growth.\nउत्पादकता में कमी, स्वास्थ्य खर्च में वृद्धि और आर्थिक वृद्धि में कमी।"
+  },
+  {
+    "q": "For how long was Puneet Sagar Abhiyan initially launched?",
+    "options": [
+      "Three months",
+      "One year",
+      "One month",
+      "Six months"
+    ],
+    "answer": 2,
+    "explain": "It was initially launched for a period of one month.\nपुनीत सागर अभियान शुरू में एक महीने के लिए शुरू हुआ।"
+  },
+  {
+    "q": "What does the POCSO Act make mandatory for anyone aware of an offence?",
+    "options": [
+      "Recording a statement",
+      "Reporting it to the authorities",
+      "Filing a private complaint",
+      "Informing the child's school"
+    ],
+    "answer": 1,
+    "explain": "Mandatory reporting - Anyone aware of an offence must report it to the authorities\nPOCSO: अपराध की जानकारी रखने वाले हर व्यक्ति को अधिकारियों को सूचित करना अनिवार्य है।"
+  },
+  {
+    "q": "What do patriarchal structures contribute to?",
+    "options": [
+      "Caste discrimination",
+      "Religious intolerance",
+      "Economic inequality",
+      "Gender discrimination and violence against women, limiting their opportunities and freedoms"
+    ],
+    "answer": 3,
+    "explain": "Patriarchal structures contribute to gender discrimination and violence against women.\nपितृसत्तात्मक ढाँचे लैंगिक भेदभाव व महिलाओं के प्रति हिंसा बढ़ाते हैं।"
+  },
+  {
+    "q": "What does the Right to Freedom of Religion guarantee?",
+    "options": [
+      "The freedom to practice, profess and propagate one's faith",
+      "Religious instruction in government schools",
+      "State support for all religions",
+      "The right to establish religious schools"
+    ],
+    "answer": 0,
+    "explain": "Right to Freedom of Religion: Articles 25-28; practise, profess and propagate faith.\nधर्म की स्वतंत्रता (अनुच्छेद 25–28): मानने, आचरण व प्रचार की स्वतंत्रता।"
+  },
+  {
+    "q": "Which design aspect is named as part of road safety?",
+    "options": [
+      "The design of road markings",
+      "The design of roads and highways, and vehicle design",
+      "The design of traffic lights only",
+      "The design of parking areas"
+    ],
+    "answer": 1,
+    "explain": "The design of roads and highways, and vehicle design, are named.\nसड़क सुरक्षा में सड़कों/राजमार्गों का डिज़ाइन और वाहन का डिज़ाइन आता है।"
+  },
+  {
+    "q": "Morals refer to:",
+    "options": [
+      "Beliefs and values individuals hold about what is right and wrong",
+      "Only laws passed by governments",
+      "Rules applicable only to professionals",
+      "Military orders"
+    ],
+    "answer": 0,
+    "explain": "Morals are the beliefs and values an individual holds about what is right and wrong.\nनैतिकता = सही-गलत के बारे में व्यक्ति के विश्वास और मूल्य।"
+  },
+  {
+    "q": "Consistency in behaviour strengthens trust because it allows others to:",
+    "options": [
+      "Control our actions",
+      "Predict how someone will behave",
+      "Avoid communication",
+      "Ignore responsibilities"
+    ],
+    "answer": 1,
+    "explain": "Consistent behaviour lets others predict how someone will behave, which strengthens trust.\nव्यवहार में एकरूपता से दूसरे अनुमान लगा पाते हैं, जिससे भरोसा बढ़ता है।"
+  },
+  {
+    "q": "Which commandment requires a cadet to own an infringement voluntarily?",
+    "options": [
+      "I shall not do anything selfish or mean",
+      "I shall not bring the organisation into disrepute",
+      "I shall accept voluntarily my responsibility for any infringement of this code",
+      "I shall not lie, steal or cheat"
+    ],
+    "answer": 2,
+    "explain": "The fourth commandment is: I shall accept voluntarily my responsibility for any infringement of this code.\nचौथा आदेश: मैं इस संहिता के किसी उल्लंघन की ज़िम्मेदारी स्वेच्छा से स्वीकार करूँगा।"
+  },
+  {
+    "q": "In the lesson, morals are associated primarily with the level.",
+    "options": [
+      "Individual",
+      "Organisational only",
+      "Governmental only",
+      "Professional only"
+    ],
+    "answer": 0,
+    "explain": "Morals operate at the level of the individual.\nनैतिकता व्यक्ति के स्तर पर कार्य करती है।"
+  },
+  {
+    "q": "Honesty encourages individuals to take:",
+    "options": [
+      "Responsibility for their actions",
+      "Credit for others' work",
+      "Shortcuts",
+      "Personal advantages"
+    ],
+    "answer": 0,
+    "explain": "Honesty encourages accountability: people take responsibility for their actions.\nईमानदारी जवाबदेही बढ़ाती है: लोग अपने कार्यों की ज़िम्मेदारी लेते हैं।"
+  },
+  {
+    "q": "Who arranges the witnesses for a committee discussion?",
+    "options": [
+      "The Battalion Commander",
+      "The officer guide, who neither questions nor briefs them",
+      "The Chairman",
+      "The committee members jointly"
+    ],
+    "answer": 1,
+    "explain": "The officer guide arranges the witnesses, and neither questions nor briefs them.\nऑफिसर गाइड गवाह तय करता है, पर न उनसे सवाल करता है न उन्हें ब्रीफ करता है।"
+  },
+  {
+    "q": "The following is Not is Leadership Trait.",
+    "options": [
+      "Bearing",
+      "Enthusiasm",
+      "Depend ability",
+      "Discipline"
+    ],
+    "answer": 3,
+    "explain": "Discipline is not one of the leadership traits in the list.\nअनुशासन सूची के नेतृत्व गुणों में नहीं है (पेपर की कुंजी अनुसार)।"
+  },
+  {
+    "q": "According to the chapter, personality is shaped by the ethos learned from:",
+    "options": [
+      "Family",
+      "Only classmates",
+      "Only social media",
+      "Only workplaces"
+    ],
+    "answer": 0,
+    "explain": "Personality is shaped by the ethos learned from family and the environment.\nव्यक्तित्व परिवार और परिवेश से सीखे मूल्यों से बनता है।"
+  },
+  {
+    "q": "One purpose of a GD is to:",
+    "options": [
+      "Share perspectives",
+      "Prevent discussion",
+      "Avoid problem solving",
+      "Suppress opinions"
+    ],
+    "answer": 0,
+    "explain": "One purpose of a group discussion is to share perspectives.\nसमूह चर्चा का एक उद्देश्य दृष्टिकोण साझा करना है।"
+  },
+  {
+    "q": "The main purpose of an effective self-introduction is to create a:",
+    "options": [
+      "Positive impression",
+      "Negative impression",
+      "Long argument",
+      "Formal examination"
+    ],
+    "answer": 0,
+    "explain": "An effective self-introduction exists to create a positive impression.\nप्रभावी स्वयं-परिचय का उद्देश्य सकारात्मक छाप छोड़ना है।"
+  },
+  {
+    "q": "Critical Thinking involves Logical Thinking and.",
+    "options": [
+      "Moral Courage",
+      "Mental Ability",
+      "Reasoning",
+      "Good Vocabulary"
+    ],
+    "answer": 2,
+    "explain": "Critical thinking involves analysing, reasoning and evaluating — all of the above.\nक्रिटिकल थिंकिंग में विश्लेषण, तर्क (रीज़निंग) और मूल्यांकन शामिल हैं।"
+  },
+  {
+    "q": "Feedback useful for self-improvement may come from:",
+    "options": [
+      "Friends, family, colleagues and even detractors",
+      "Only close friends",
+      "Only teachers",
+      "Only senior officers"
+    ],
+    "answer": 0,
+    "explain": "Feedback may come from friends, family, colleagues and even detractors.\nप्रतिक्रिया मित्रों, परिवार, सहकर्मियों और आलोचकों से भी मिल सकती है।"
+  },
+  {
+    "q": "The word 'kritikos', associated with critical thinking, means:",
+    "options": [
+      "Able to judge or discern",
+      "Able to command",
+      "Able to memorise",
+      "Able to entertain"
+    ],
+    "answer": 0,
+    "explain": "The word kritikos means able to judge or discern.\n\"क्रिटिकोस\" का अर्थ है परखने या भेद करने में सक्षम।"
+  },
+  {
+    "q": "Candidates in the described GD gather around a:",
+    "options": [
+      "Table in a room",
+      "Parade ground",
+      "Sports field",
+      "Stage"
+    ],
+    "answer": 0,
+    "explain": "Candidates gather around a table in a room for the discussion.\nप्रतिभागी कमरे में मेज़ के चारों ओर बैठते हैं।"
+  },
+  {
+    "q": "An effective self-introduction should be delivered with:",
+    "options": [
+      "Enthusiasm and passion",
+      "Hostility",
+      "Indifference",
+      "Monotony"
+    ],
+    "answer": 0,
+    "explain": "A self-introduction should be delivered with enthusiasm and passion.\nस्वयं-परिचय उत्साह और जुनून के साथ दें।"
+  },
+  {
+    "q": "A well-defined problem should ideally be expressed in:",
+    "options": [
+      "One concise sentence",
+      "Several unrelated paragraphs",
+      "A single word only",
+      "A numerical formula only"
+    ],
+    "answer": 0,
+    "explain": "A well-defined problem should be expressed in one concise sentence.\nअच्छी तरह परिभाषित समस्या एक संक्षिप्त वाक्य में व्यक्त हो।"
+  },
+  {
+    "q": "A good listener should:",
+    "options": [
+      "Focus entirely on the speaker without distractions",
+      "Interrupt frequently",
+      "Ignore feedback",
+      "Plan a reply instead of listening"
+    ],
+    "answer": 0,
+    "explain": "A good listener focuses entirely on the speaker, without distraction.\nअच्छा श्रोता बिना विचलित हुए वक्ता पर पूरा ध्यान देता है।"
+  },
+  {
+    "q": "Decision making should consider the:",
+    "options": [
+      "Advantages and disadvantages of each option",
+      "Popularity of each option only",
+      "Appearance of each option",
+      "Age of the decision maker only"
+    ],
+    "answer": 0,
+    "explain": "Decision making - Selecting from a variety of possibilities, considering the advantages and disadvantages of each option.\nनिर्णय में हर विकल्प के लाभ-हानि पर विचार करें।"
+  },
+  {
+    "q": "Group discussion emerged as a testing tool in the:",
+    "options": [
+      "1940s",
+      "1920s",
+      "1960s",
+      "1990s"
+    ],
+    "answer": 0,
+    "explain": "Group discussion emerged as a testing tool in the 1940s.\nसमूह चर्चा 1940 के दशक में परीक्षण उपकरण के रूप में उभरी।"
+  },
+  {
+    "q": "Which is an example of an IoT device mentioned in the handbook?",
+    "options": [
+      "A smartwatch",
+      "A paper notebook",
+      "A printed photograph",
+      "A non-electronic chair"
+    ],
+    "answer": 0,
+    "explain": "A smartwatch is the example given of an Internet-of-Things device.\nस्मार्टवॉच इंटरनेट ऑफ थिंग्स (IoT) उपकरण का उदाहरण है।"
+  },
+  {
+    "q": "What should a user consider before publishing a post?",
+    "options": [
+      "Its respectfulness, accuracy and potential impact",
+      "Only the number of expected likes",
+      "Only its spelling",
+      "Only its length"
+    ],
+    "answer": 0,
+    "explain": "Before publishing, consider whether the post is respectful, accurate and what impact it may have.\nपोस्ट करने से पहले देखें कि वह सम्मानजनक, सटीक है और उसका क्या प्रभाव होगा।"
+  },
+  {
+    "q": "Which group is identified as being especially affected by social-media-related mental-health risks?",
+    "options": [
+      "Young users",
+      "Only professional athletes",
+      "Only software engineers",
+      "Only advertisers"
+    ],
+    "answer": 0,
+    "explain": "Young users are the most affected, because identity and self-worth are still forming at that age.\nयुवा उपयोगकर्ता सबसे अधिक प्रभावित होते हैं, क्योंकि उस उम्र में पहचान व आत्म-मूल्य बन रहे होते हैं।"
+  },
+  {
+    "q": "Which Indian agency is the national nodal point for cybersecurity?",
+    "options": [
+      "National Crime Records Bureau (NCRB)",
+      "Indian Computer Emergency Response Team (CERT-In)",
+      "Central Bureau of Investigation (CBI)",
+      "Data Protection Authority (Proposed)"
+    ],
+    "answer": 1,
+    "explain": "CERT-In, the Indian Computer Emergency Response Team, is the national nodal point for cybersecurity.\nCERT-In साइबर सुरक्षा का राष्ट्रीय नोडल केंद्र है।"
+  },
+  {
+    "q": "IRS stands for:",
+    "options": [
+      "Indian Revenue Service",
+      "Indian Railway Service",
+      "None of the above",
+      "Indian Reserve Service"
+    ],
+    "answer": 0,
+    "explain": "IRS stands for the Indian Revenue Service.\nIRS = इंडियन रेवेन्यू सर्विस।"
+  },
+  {
+    "q": "Which of the following is a part of a Psychological Test?",
+    "options": [
+      "Group Planning Exercise (GPE)",
+      "Word Association Test (WAT)",
+      "Progressive Group Task (PGT)",
+      "Medical Examination"
+    ],
+    "answer": 1,
+    "explain": "WAT: Word Association Test, a psychological test of writing sentences from words.\nWAT मनोवैज्ञानिक परीक्षण का हिस्सा है; शब्दों से वाक्य लिखने होते हैं।"
+  },
+  {
+    "q": "The National Security Guard (NSG) is primarily responsible for:",
+    "options": [
+      "Border guarding",
+      "Counterterrorism operations and hostage rescue",
+      "Internal security operations",
+      "Industrial security"
+    ],
+    "answer": 1,
+    "explain": "NSG: counterterrorism operations and hostage rescue.\nNSG का मुख्य कार्य आतंकवाद-रोधी अभियान और बंधक मुक्ति है।"
+  },
+  {
+    "q": "Generating a lot of ideas without judging them is a form of which technique?",
+    "options": [
+      "Brainstorming",
+      "Mind Mapping",
+      "SCAMPER",
+      "Agile"
+    ],
+    "answer": 0,
+    "explain": "Generating many ideas without judging them is brainstorming, where judgement is deliberately held back.\nबिना आकलन के बहुत से विचार उत्पन्न करना ब्रेनस्टॉर्मिंग है।"
+  },
+  {
+    "q": "Lack of collaboration amongst Innovators arises due to:",
+    "options": [
+      "Innovators tend to Isolate themselves",
+      "Poor communication",
+      "Secrecy",
+      "Insecurity"
+    ],
+    "answer": 0,
+    "explain": "Lack of collaboration arises because innovators tend to isolate themselves.\nसहयोग की कमी इसलिए होती है क्योंकि इनोवेटर खुद को अलग-थलग कर लेते हैं।"
+  },
+  {
+    "q": "The technique that is best for first timer and for ideas that need developing:",
+    "options": [
+      "Bubble Map",
+      "Flow Chart",
+      "Brain writing",
+      "Simple Mind Map"
+    ],
+    "answer": 3,
+    "explain": "A Simple Mind Map suits first timers and ideas that still need developing.\nसिंपल माइंड मैप पहली बार बनाने वालों और विकसित होने वाले विचारों के लिए उपयुक्त है।"
+  },
+  {
+    "q": "What is the Jaipur Foot?",
+    "options": [
+      "Largest foot in Jaipur",
+      "Prosthetic",
+      "Shoe",
+      "Capital of Rajasthan"
+    ],
+    "answer": 1,
+    "explain": "The Jaipur Foot is a prosthetic limb.\nजयपुर फुट एक कृत्रिम अंग (प्रोस्थेटिक) है।"
+  },
+  {
+    "q": "Which of the following exercises is an example of aerobic exercise?",
+    "options": [
+      "Weightlifting",
+      "Sprinting",
+      "Jumping jacks",
+      "Yoga"
+    ],
+    "answer": 2,
+    "explain": "Jumping jacks are an example of aerobic exercise, raising the heart rate steadily for cardiovascular health.\nजंपिंग जैक्स एरोबिक व्यायाम का उदाहरण है; यह हृदय गति को स्थिर रूप से बढ़ाता है।"
+  },
+  {
+    "q": "What is the first step in maintaining proper hand hygiene?",
+    "options": [
+      "Drying hands with a towel",
+      "Using hand sanitizer",
+      "Washing hands with soap and water",
+      "Rinsing hands with plain water"
+    ],
+    "answer": 2,
+    "explain": "The first step in proper hand hygiene is washing hands with soap and water.\nहाथ स्वच्छता का पहला चरण: साबुन और पानी से हाथ धोना।"
+  },
+  {
+    "q": "Which illness is given as an example of a fungal infection?",
+    "options": [
+      "Influenza",
+      "Athlete's foot",
+      "Malaria",
+      "Tuberculosis"
+    ],
+    "answer": 1,
+    "explain": "Athlete's foot is the example given of a fungal infection.\nएथलीट फुट फफूँदी संक्रमण का उदाहरण है।"
+  },
+  {
+    "q": "Which of the following is NOT a sign of shock?",
+    "options": [
+      "Cold, clammy skin",
+      "Rapid pulse",
+      "Heavy sweating",
+      "Slow, strong pulse"
+    ],
+    "answer": 3,
+    "explain": "A slow, strong pulse is not a sign of shock, and appears as a wrong option.\nधीमी, मज़बूत नब्ज़ शॉक का लक्षण नहीं है।"
+  },
+  {
+    "q": "On what is the primary classification of wounds based?",
+    "options": [
+      "Their degree of contamination",
+      "Their cause and the resulting injury, as open or closed",
+      "Their depth",
+      "Their severity"
+    ],
+    "answer": 1,
+    "explain": "The primary classification rests on the cause and resulting injury, as open or closed.\nघावों का मुख्य वर्गीकरण कारण व चोट के आधार पर खुला या बंद है।"
+  },
+  {
+    "q": "Which social conditions negatively affect mental health?",
+    "options": [
+      "Competitive workplaces",
+      "Frequent relocation",
+      "Isolation, discrimination or toxic interactions",
+      "Large families"
+    ],
+    "answer": 2,
+    "explain": "Social conditions - Isolation, discrimination or toxic interactions affect it negatively\nअकेलापन, भेदभाव या हानिकारक संबंध मानसिक स्वास्थ्य पर बुरा असर डालते हैं।"
+  },
+  {
+    "q": "Why is stress described as not always bad?",
+    "options": [
+      "It improves memory permanently",
+      "A little of it is required for better performance",
+      "It builds physical strength",
+      "It shortens reaction time"
+    ],
+    "answer": 1,
+    "explain": "A little of it is actually required for better performance.\nथोड़ा तनाव बेहतर प्रदर्शन के लिए आवश्यक है।"
+  },
+  {
+    "q": "In what form is the energy in food delivered?",
+    "options": [
+      "Grams",
+      "Joules per gram",
+      "Servings",
+      "Calories"
+    ],
+    "answer": 3,
+    "explain": "The energy in food is delivered in the form of calories.\nभोजन की ऊर्जा कैलोरी में मापी जाती है।"
+  },
+  {
+    "q": "On which date is International Yoga Day celebrated?",
+    "options": [
+      "21 July",
+      "21 May",
+      "1 June",
+      "21 June"
+    ],
+    "answer": 3,
+    "explain": "International Yoga Day is celebrated on 21 June.\nअंतरराष्ट्रीय योग दिवस 21 जून को मनाया जाता है।"
+  },
+  {
+    "q": "Physical fitness can enhance which cognitive ability?",
+    "options": [
+      "Concentration and focus",
+      "Only height",
+      "Only appetite",
+      "Only eyesight"
+    ],
+    "answer": 0,
+    "explain": "Physical fitness enhances concentration and focus.\nशारीरिक फिटनेस एकाग्रता और ध्यान बढ़ाती है।"
+  },
+  {
+    "q": "Maintaining hygiene and sanitation is essential for overall:",
+    "options": [
+      "Health and well-being",
+      "Entertainment",
+      "Competition",
+      "Academic grading"
+    ],
+    "answer": 0,
+    "explain": "It is essential for overall health and well-being.\nस्वच्छता व स्वास्थ्य-विज्ञान समग्र स्वास्थ्य व कल्याण के लिए आवश्यक हैं।"
+  },
+  {
+    "q": "Which complications are named for HIV/AIDS?",
+    "options": [
+      "Liver damage and cirrhosis",
+      "Severe anaemia and cerebral malaria",
+      "Opportunistic infections and cancer",
+      "Pneumonia and long COVID"
+    ],
+    "answer": 2,
+    "explain": "HIV/AIDS - Complications: opportunistic infections and cancer.\nHIV/AIDS की जटिलताएँ: अवसरवादी संक्रमण और कैंसर।"
+  },
+  {
+    "q": "When performing CPR on an adult, how deep should the chest compressions be?",
+    "options": [
+      "1-2 inches",
+      "2-3 inches",
+      "4-5 inches",
+      "6-7 inches"
+    ],
+    "answer": 1,
+    "explain": "Adult chest compressions should be 2-3 inches deep.\nवयस्क CPR में छाती दबाव 2–3 इंच गहरा होना चाहिए।"
+  },
+  {
+    "q": "What is a closed wound or contusion?",
+    "options": [
+      "A wound that has been closed with stitches",
+      "A wound covered by a dressing",
+      "A bruise where tissues are torn or ruptured without breaking the skin",
+      "A wound that has healed over"
+    ],
+    "answer": 2,
+    "explain": "A closed wound or contusion is a bruise where tissues are torn or ruptured without breaking the skin.\nबंद घाव/कंट्यूज़न: त्वचा टूटे बिना ऊतकों के फटने से बना नील।"
+  },
+  {
+    "q": "What is empathy defined as here?",
+    "options": [
+      "Sympathy for those in difficulty",
+      "Agreement with another's view",
+      "Willingness to help others",
+      "The ability to understand and share the feelings of others based on one's own experiences"
+    ],
+    "answer": 3,
+    "explain": "Empathy - The ability to understand and share the feelings of others based on one's own experiences.\nसहानुभूति (एम्पैथी) = अपने अनुभवों के आधार पर दूसरों की भावनाओं को समझने व साझा करने की क्षमता।"
+  },
+  {
+    "q": "Which environmental and social factors are named as stressors?",
+    "options": [
+      "Noise, pollution, crowded spaces, discrimination, social injustice, bullying and global crises",
+      "Urbanisation and migration",
+      "Traffic and commuting",
+      "Climate change and deforestation"
+    ],
+    "answer": 0,
+    "explain": "Environmental and social: noise, pollution, crowding, discrimination, bullying, global crises.\nतनाव कारक: शोर, प्रदूषण, भीड़, भेदभाव, धमकाना, वैश्विक संकट।"
+  },
+  {
+    "q": "Why is water grouped with the macronutrients despite providing no calories?",
+    "options": [
+      "It is essential for life and needed in large quantities",
+      "It is absorbed like a nutrient",
+      "It carries energy to the cells",
+      "It contains dissolved minerals"
+    ],
+    "answer": 0,
+    "explain": "Water is essential for life and is needed in large quantities.\nजल जीवन के लिए आवश्यक है और बड़ी मात्रा में चाहिए, इसलिए इसे मैक्रोन्यूट्रिएंट में गिना जाता है।"
+  },
+  {
+    "q": "What is Pratyahara?",
+    "options": [
+      "Control of the breath",
+      "Effortless concentration",
+      "Withdrawing the senses inward",
+      "Deep relaxation of the mind"
+    ],
+    "answer": 2,
+    "explain": "Pratyahara - Withdrawing the senses inward. Sit timed NCC mock papers online, marked instantly with results by subject: cadexaindia.com\nप्रत्याहार = इंद्रियों को भीतर की ओर समेटना।"
   }
 ]
